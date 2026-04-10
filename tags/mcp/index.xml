@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>MCP on KEEP IT REAL</title>
     <link>https://hy4real.github.io/tags/mcp/</link>
     <description>Recent content in MCP on KEEP IT REAL</description>
-    <generator>Hugo -- 0.152.2</generator>
+    <generator>Hugo</generator>
     <language>zh</language>
     <lastBuildDate>Wed, 12 Nov 2025 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://hy4real.github.io/tags/mcp/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://hy4real.github.io/posts/deeplearningday4/</link>
       <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
       <guid>https://hy4real.github.io/posts/deeplearningday4/</guid>
-      <description>从零开始学习深度学习</description>
+      <description>&lt;h2 id=&#34;神经元模型&#34;&gt;神经元模型&lt;/h2&gt;&#xA;&lt;p&gt;基本脑细胞被称为神经元，麦卡洛克和皮茨在论文中给出了高度简化的神经元模型。该模型（我们将其称为 MCP 神经元）在计算机科学领域具有重要意义。相互连接的 MCP 神经元群被称为人工神经网络。&lt;/p&gt;&#xA;&lt;p&gt;MCP 神经元具有多个输入 $x_1, &amp;hellip;, x_n$。这些输入代表了从神经元突触接收到的输入信号。因此，$x_i$ 可以是 $1$，对应于来自第 $i$ 个连接的输入信号的存在，或者 $x_i$ 是 $0$，对应于不存在来自第 $i$ 次连接的信号。MCP 神经元产生一个输出 $y$，它可以是 $1$，对应于发送信号的神经元，也可以是 $0$，对应于保持静止的神经元。数学上，MCP 神经元是一个函数，它接受 $1$ 和 $0$ 的 $n$ 元组，并产生 $1$ 或 $0$。为了量化每个突触对 MCP 神经元的影响，我们将权重 $w_i$ 分配给每个输入 $x_i$。权重是十进制数，权重的大小对应于相关连接对 MCP 神经元的影响程度。正权重对应于兴奋性突触，负权重对应于抑制性突触。每个输入都乘以相应的权重，然后将这些加权输入加在一起，得到&lt;/p&gt;&#xA;&lt;p&gt;$$&#xA;w_1 \times x_1 + w_2 \times x_2 + &amp;hellip; + w_n \times x_n&#xA;$$&lt;/p&gt;&#xA;&lt;p&gt;其中 $w_i \times x_i$ 表示 $w_i$ 乘以 $x_i$。这对应于假设由神经元执行的输入信号的求和。最后，有一个阈值 $T$，它是一个十进制数，与信号的加权和进行比较。这对应于接收信号之和必须超过的表观阈值，才能使神经元&amp;quot;放电&amp;quot;。如果&lt;/p&gt;&#xA;&lt;p&gt;$$&#xA;w_1 \times x_1 + w_2 \times x_2 + &amp;hellip; + w_n \times x_n \geq T&#xA;$$&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
