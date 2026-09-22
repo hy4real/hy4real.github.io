@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>高中同学 on KEEP IT REAL</title>
+    <link>http://localhost:4321/tags/%E9%AB%98%E4%B8%AD%E5%90%8C%E5%AD%A6/</link>
+    <description>Recent content in 高中同学 on KEEP IT REAL</description>
+    <generator>Hugo -- 0.161.1</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 22 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:4321/tags/%E9%AB%98%E4%B8%AD%E5%90%8C%E5%AD%A6/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>明日巴陵道，秋山又几重</title>
+      <link>http://localhost:4321/posts/hushen/</link>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:4321/posts/hushen/</guid>
+      <description>人生不相见，动如参与商。今夕复何夕，共此灯烛光。</description>
+    </item>
+  </channel>
+</rss>
