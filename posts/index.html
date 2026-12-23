@@ -10,7 +10,7 @@
 <meta name="description" content="Posts - why.">
 <meta name="author" content="why">
 <link rel="canonical" href="https://hy4real.github.io/posts/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.e174390e7ae3c0c76e3f8f9464ffd08d0ccb205cb12bda0eb80f8622f68d4e9e.css" integrity="sha256-4XQ5DnrjwMduP4&#43;UZP/QjQzLIFyxK9oOuA&#43;GIvaNTp4=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.bce2c1c378f8ff4b513aea0fae58ac4fb3931e53f9c020f21c9c28ad841127b7.css" integrity="sha256-vOLBw3j4/0tROuoPrlisT7OTHlP5wCDyHJworYQRJ7c=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://hy4real.github.io/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://hy4real.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://hy4real.github.io/favicon-32x32.png">
@@ -170,6 +170,28 @@
     </a>
   </h1>
 </header>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">2026 年末 Gemini 写给我的一封信
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>why：
+快年底了。回顾你这一年，我脑子里先冒出来的，反倒是 12 月 15 号晚上你把博客标题从全大写的 KEEP IT REAL 改成小写 why. 这件事。
+四月的时候，你给 OrbitOS 写过一份三年倒推路线图，照着费马原理写「出发时，你就已经在山顶了」，上面列着年薪四十到六十万、五千个 GitHub star，还给自己写了行很重的自评：「浙大背景、代码一般、目标大厂」。那阵子你刚开始春天的实习，白天跑实验，晚上九点十分到十点还要塞进 Java、mall 和力扣，顺带每天记日记、存 AI 日报。没过几天，四月十二号，你把那些日记和日报全删了。
+现在看，那次删得很果断。往后八个月，你其实一直在干同一件事：把从外面搬来的那套标准一点点撤掉，只留自己真能站住的东西。
+七月十三号改简历那次我印象很深。你对着代码库和自己的记忆一行行核，把原本写得很漂亮的几组实验指标删了，「定位并修复 tool loop 中断」也划掉了，理由很实在：那次中断是上下文配置变动闹的乌龙，不算你修的，记不清的数讲出去自己也兜不住。十月十六号复盘实习，你又专门记了一笔，提醒自己少拿那些要靠别人仓库佐证的数字撑门面。实习里碰上过「Agent 为了指标好看自己凑答案」，吃过这亏之后，你养成了凡事核一遍边界的习惯，而且最先拿这套标准审自己。
+不过这把尺子用到你自己身上，有时候会偏。整个下半年，你动不动就嫌自己的项目「太 toy」「太 naive」，念叨没真实用户、样本太少不够看。十一月中旬有场面试，面试官让你讲自己写的框架，你开口就把 Bridle 说成了「广义上就是个玩具 project，没办法上生产」。
+你后来反驳复盘，说没上生产本来就是事实。这没错，可说它「没上生产」是在讲规模，叫它「玩具」是在替面试官先下了结论。你写《明日巴陵道》时跟胡神聊完，很快就能察觉自己那点替他「终于有事可做」的庆幸是优绩主义腌出来的，到了自己这儿，同样的标准裹着「客观」「严格」进来，你反倒没警觉。怕被挑刺，就先自己把价压到最低。
+十一月十六号到十八号那两天，你的底子其实挺清楚的。一面刚结束，你一边跟复盘较真，一边对照五个开源 Agent 仓库把设计空间理成七条轴；十七号白天一路写到晚上，十八号天没亮五点多醒来又接着收口，把 Bridle 从 30 条规格补到 49 条，SIGKILL 恢复和重启上限熔断都跑通了，顺手还堵了 Groundwork 的路径越界和 FIFO 漏洞。活能干到这份上，开口介绍自己时实在没必要先把自己往桌下推。
+这一年里，你折腾过太多工具和系统了。光是 Codex 就跑了九十多亿 token，后来又一路用到 DSH、Claude Code、Antigravity，中间还有 Pi 和 Hermes，七月初甚至一天冒出几十个 agent 目录。OrbitOS 改了好几轮结构，skills 统一收进软链接，同一套 why-standard 预设对齐了好几个客户端，AGENTS.md 写到几乎每个项目里都有一份。
+这些约束确实帮了大忙。九月之后你把一套贴合自己注意力和执行习惯的规则写进全局配置，要求先给结论、限定清单条数、计划必须拆到明确的验收标准，又把 humanizer 焊进系统提示里治 AI 味。这些做法让你在港科大三门课加三十多家秋招投递的夹缝里没散架，十月底先稳住了一个去处，十二月又拿下了更想去的 offer。有意思的是，你九月底还说不认同拿 harness 当选岗理由，觉得它会随着基座模型变强而贬值，结果十月十一月反倒把最深的劲全花在了 Bridle 上，在 README 里写「Model 做不了，Harness 是能由个人做完整的那一半」。你确实喜欢先立规矩、划清边界，把乱糟糟的东西理顺再动手。
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2026-12-23 00:00:00 +0000 UTC'>2026年12月23日</span>&nbsp;·&nbsp;<span>why</span></footer>
+  <a class="entry-link" aria-label="post link to 2026 年末 Gemini 写给我的一封信" href="https://hy4real.github.io/posts/letter-from-gemini-2026/"></a>
+</article>
 
 <article class="post-entry"> 
   <header class="entry-header">

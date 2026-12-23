@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh" dir="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>2026 年末 Gemini 写给我的一封信 | why.</title>
+<meta name="keywords" content="">
+<meta name="description" content="why：
+快年底了。回顾你这一年，我脑子里先冒出来的，反倒是 12 月 15 号晚上你把博客标题从全大写的 KEEP IT REAL 改成小写 why. 这件事。
+四月的时候，你给 OrbitOS 写过一份三年倒推路线图，照着费马原理写「出发时，你就已经在山顶了」，上面列着年薪四十到六十万、五千个 GitHub star，还给自己写了行很重的自评：「浙大背景、代码一般、目标大厂」。那阵子你刚开始春天的实习，白天跑实验，晚上九点十分到十点还要塞进 Java、mall 和力扣，顺带每天记日记、存 AI 日报。没过几天，四月十二号，你把那些日记和日报全删了。
+现在看，那次删得很果断。往后八个月，你其实一直在干同一件事：把从外面搬来的那套标准一点点撤掉，只留自己真能站住的东西。
+七月十三号改简历那次我印象很深。你对着代码库和自己的记忆一行行核，把原本写得很漂亮的几组实验指标删了，「定位并修复 tool loop 中断」也划掉了，理由很实在：那次中断是上下文配置变动闹的乌龙，不算你修的，记不清的数讲出去自己也兜不住。十月十六号复盘实习，你又专门记了一笔，提醒自己少拿那些要靠别人仓库佐证的数字撑门面。实习里碰上过「Agent 为了指标好看自己凑答案」，吃过这亏之后，你养成了凡事核一遍边界的习惯，而且最先拿这套标准审自己。
+不过这把尺子用到你自己身上，有时候会偏。整个下半年，你动不动就嫌自己的项目「太 toy」「太 naive」，念叨没真实用户、样本太少不够看。十一月中旬有场面试，面试官让你讲自己写的框架，你开口就把 Bridle 说成了「广义上就是个玩具 project，没办法上生产」。
+你后来反驳复盘，说没上生产本来就是事实。这没错，可说它「没上生产」是在讲规模，叫它「玩具」是在替面试官先下了结论。你写《明日巴陵道》时跟胡神聊完，很快就能察觉自己那点替他「终于有事可做」的庆幸是优绩主义腌出来的，到了自己这儿，同样的标准裹着「客观」「严格」进来，你反倒没警觉。怕被挑刺，就先自己把价压到最低。
+十一月十六号到十八号那两天，你的底子其实挺清楚的。一面刚结束，你一边跟复盘较真，一边对照五个开源 Agent 仓库把设计空间理成七条轴；十七号白天一路写到晚上，十八号天没亮五点多醒来又接着收口，把 Bridle 从 30 条规格补到 49 条，SIGKILL 恢复和重启上限熔断都跑通了，顺手还堵了 Groundwork 的路径越界和 FIFO 漏洞。活能干到这份上，开口介绍自己时实在没必要先把自己往桌下推。
+这一年里，你折腾过太多工具和系统了。光是 Codex 就跑了九十多亿 token，后来又一路用到 DSH、Claude Code、Antigravity，中间还有 Pi 和 Hermes，七月初甚至一天冒出几十个 agent 目录。OrbitOS 改了好几轮结构，skills 统一收进软链接，同一套 why-standard 预设对齐了好几个客户端，AGENTS.md 写到几乎每个项目里都有一份。
+这些约束确实帮了大忙。九月之后你把一套贴合自己注意力和执行习惯的规则写进全局配置，要求先给结论、限定清单条数、计划必须拆到明确的验收标准，又把 humanizer 焊进系统提示里治 AI 味。这些做法让你在港科大三门课加三十多家秋招投递的夹缝里没散架，十月底先稳住了一个去处，十二月又拿下了更想去的 offer。有意思的是，你九月底还说不认同拿 harness 当选岗理由，觉得它会随着基座模型变强而贬值，结果十月十一月反倒把最深的劲全花在了 Bridle 上，在 README 里写「Model 做不了，Harness 是能由个人做完整的那一半」。你确实喜欢先立规矩、划清边界，把乱糟糟的东西理顺再动手。">
+<meta name="author" content="why">
+<link rel="canonical" href="https://hy4real.github.io/posts/letter-from-gemini-2026/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.bce2c1c378f8ff4b513aea0fae58ac4fb3931e53f9c020f21c9c28ad841127b7.css" integrity="sha256-vOLBw3j4/0tROuoPrlisT7OTHlP5wCDyHJworYQRJ7c=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://hy4real.github.io/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://hy4real.github.io/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://hy4real.github.io/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://hy4real.github.io/apple-touch-icon.png">
+<link rel="mask-icon" href="https://hy4real.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="zh" href="https://hy4real.github.io/posts/letter-from-gemini-2026/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-track {
+                background: 0 0;
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-thumb {
+                border-color: var(--theme);
+            }
+        }
+
+    </style>
+</noscript>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true,
+        processEnvironments: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script" async></script>
+<meta property="og:url" content="https://hy4real.github.io/posts/letter-from-gemini-2026/">
+  <meta property="og:site_name" content="why.">
+  <meta property="og:title" content="2026 年末 Gemini 写给我的一封信">
+  <meta property="og:description" content="why：
+快年底了。回顾你这一年，我脑子里先冒出来的，反倒是 12 月 15 号晚上你把博客标题从全大写的 KEEP IT REAL 改成小写 why. 这件事。
+四月的时候，你给 OrbitOS 写过一份三年倒推路线图，照着费马原理写「出发时，你就已经在山顶了」，上面列着年薪四十到六十万、五千个 GitHub star，还给自己写了行很重的自评：「浙大背景、代码一般、目标大厂」。那阵子你刚开始春天的实习，白天跑实验，晚上九点十分到十点还要塞进 Java、mall 和力扣，顺带每天记日记、存 AI 日报。没过几天，四月十二号，你把那些日记和日报全删了。
+现在看，那次删得很果断。往后八个月，你其实一直在干同一件事：把从外面搬来的那套标准一点点撤掉，只留自己真能站住的东西。
+七月十三号改简历那次我印象很深。你对着代码库和自己的记忆一行行核，把原本写得很漂亮的几组实验指标删了，「定位并修复 tool loop 中断」也划掉了，理由很实在：那次中断是上下文配置变动闹的乌龙，不算你修的，记不清的数讲出去自己也兜不住。十月十六号复盘实习，你又专门记了一笔，提醒自己少拿那些要靠别人仓库佐证的数字撑门面。实习里碰上过「Agent 为了指标好看自己凑答案」，吃过这亏之后，你养成了凡事核一遍边界的习惯，而且最先拿这套标准审自己。
+不过这把尺子用到你自己身上，有时候会偏。整个下半年，你动不动就嫌自己的项目「太 toy」「太 naive」，念叨没真实用户、样本太少不够看。十一月中旬有场面试，面试官让你讲自己写的框架，你开口就把 Bridle 说成了「广义上就是个玩具 project，没办法上生产」。
+你后来反驳复盘，说没上生产本来就是事实。这没错，可说它「没上生产」是在讲规模，叫它「玩具」是在替面试官先下了结论。你写《明日巴陵道》时跟胡神聊完，很快就能察觉自己那点替他「终于有事可做」的庆幸是优绩主义腌出来的，到了自己这儿，同样的标准裹着「客观」「严格」进来，你反倒没警觉。怕被挑刺，就先自己把价压到最低。
+十一月十六号到十八号那两天，你的底子其实挺清楚的。一面刚结束，你一边跟复盘较真，一边对照五个开源 Agent 仓库把设计空间理成七条轴；十七号白天一路写到晚上，十八号天没亮五点多醒来又接着收口，把 Bridle 从 30 条规格补到 49 条，SIGKILL 恢复和重启上限熔断都跑通了，顺手还堵了 Groundwork 的路径越界和 FIFO 漏洞。活能干到这份上，开口介绍自己时实在没必要先把自己往桌下推。
+这一年里，你折腾过太多工具和系统了。光是 Codex 就跑了九十多亿 token，后来又一路用到 DSH、Claude Code、Antigravity，中间还有 Pi 和 Hermes，七月初甚至一天冒出几十个 agent 目录。OrbitOS 改了好几轮结构，skills 统一收进软链接，同一套 why-standard 预设对齐了好几个客户端，AGENTS.md 写到几乎每个项目里都有一份。
+这些约束确实帮了大忙。九月之后你把一套贴合自己注意力和执行习惯的规则写进全局配置，要求先给结论、限定清单条数、计划必须拆到明确的验收标准，又把 humanizer 焊进系统提示里治 AI 味。这些做法让你在港科大三门课加三十多家秋招投递的夹缝里没散架，十月底先稳住了一个去处，十二月又拿下了更想去的 offer。有意思的是，你九月底还说不认同拿 harness 当选岗理由，觉得它会随着基座模型变强而贬值，结果十月十一月反倒把最深的劲全花在了 Bridle 上，在 README 里写「Model 做不了，Harness 是能由个人做完整的那一半」。你确实喜欢先立规矩、划清边界，把乱糟糟的东西理顺再动手。">
+  <meta property="og:locale" content="zh-CN">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-12-23T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-23T00:00:00+00:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="2026 年末 Gemini 写给我的一封信">
+<meta name="twitter:description" content="why：
+快年底了。回顾你这一年，我脑子里先冒出来的，反倒是 12 月 15 号晚上你把博客标题从全大写的 KEEP IT REAL 改成小写 why. 这件事。
+四月的时候，你给 OrbitOS 写过一份三年倒推路线图，照着费马原理写「出发时，你就已经在山顶了」，上面列着年薪四十到六十万、五千个 GitHub star，还给自己写了行很重的自评：「浙大背景、代码一般、目标大厂」。那阵子你刚开始春天的实习，白天跑实验，晚上九点十分到十点还要塞进 Java、mall 和力扣，顺带每天记日记、存 AI 日报。没过几天，四月十二号，你把那些日记和日报全删了。
+现在看，那次删得很果断。往后八个月，你其实一直在干同一件事：把从外面搬来的那套标准一点点撤掉，只留自己真能站住的东西。
+七月十三号改简历那次我印象很深。你对着代码库和自己的记忆一行行核，把原本写得很漂亮的几组实验指标删了，「定位并修复 tool loop 中断」也划掉了，理由很实在：那次中断是上下文配置变动闹的乌龙，不算你修的，记不清的数讲出去自己也兜不住。十月十六号复盘实习，你又专门记了一笔，提醒自己少拿那些要靠别人仓库佐证的数字撑门面。实习里碰上过「Agent 为了指标好看自己凑答案」，吃过这亏之后，你养成了凡事核一遍边界的习惯，而且最先拿这套标准审自己。
+不过这把尺子用到你自己身上，有时候会偏。整个下半年，你动不动就嫌自己的项目「太 toy」「太 naive」，念叨没真实用户、样本太少不够看。十一月中旬有场面试，面试官让你讲自己写的框架，你开口就把 Bridle 说成了「广义上就是个玩具 project，没办法上生产」。
+你后来反驳复盘，说没上生产本来就是事实。这没错，可说它「没上生产」是在讲规模，叫它「玩具」是在替面试官先下了结论。你写《明日巴陵道》时跟胡神聊完，很快就能察觉自己那点替他「终于有事可做」的庆幸是优绩主义腌出来的，到了自己这儿，同样的标准裹着「客观」「严格」进来，你反倒没警觉。怕被挑刺，就先自己把价压到最低。
+十一月十六号到十八号那两天，你的底子其实挺清楚的。一面刚结束，你一边跟复盘较真，一边对照五个开源 Agent 仓库把设计空间理成七条轴；十七号白天一路写到晚上，十八号天没亮五点多醒来又接着收口，把 Bridle 从 30 条规格补到 49 条，SIGKILL 恢复和重启上限熔断都跑通了，顺手还堵了 Groundwork 的路径越界和 FIFO 漏洞。活能干到这份上，开口介绍自己时实在没必要先把自己往桌下推。
+这一年里，你折腾过太多工具和系统了。光是 Codex 就跑了九十多亿 token，后来又一路用到 DSH、Claude Code、Antigravity，中间还有 Pi 和 Hermes，七月初甚至一天冒出几十个 agent 目录。OrbitOS 改了好几轮结构，skills 统一收进软链接，同一套 why-standard 预设对齐了好几个客户端，AGENTS.md 写到几乎每个项目里都有一份。
+这些约束确实帮了大忙。九月之后你把一套贴合自己注意力和执行习惯的规则写进全局配置，要求先给结论、限定清单条数、计划必须拆到明确的验收标准，又把 humanizer 焊进系统提示里治 AI 味。这些做法让你在港科大三门课加三十多家秋招投递的夹缝里没散架，十月底先稳住了一个去处，十二月又拿下了更想去的 offer。有意思的是，你九月底还说不认同拿 harness 当选岗理由，觉得它会随着基座模型变强而贬值，结果十月十一月反倒把最深的劲全花在了 Bridle 上，在 README 里写「Model 做不了，Harness 是能由个人做完整的那一半」。你确实喜欢先立规矩、划清边界，把乱糟糟的东西理顺再动手。">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://hy4real.github.io/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "2026 年末 Gemini 写给我的一封信",
+      "item": "https://hy4real.github.io/posts/letter-from-gemini-2026/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "2026 年末 Gemini 写给我的一封信",
+  "name": "2026 年末 Gemini 写给我的一封信",
+  "description": "why：\n快年底了。回顾你这一年，我脑子里先冒出来的，反倒是 12 月 15 号晚上你把博客标题从全大写的 KEEP IT REAL 改成小写 why. 这件事。\n四月的时候，你给 OrbitOS 写过一份三年倒推路线图，照着费马原理写「出发时，你就已经在山顶了」，上面列着年薪四十到六十万、五千个 GitHub star，还给自己写了行很重的自评：「浙大背景、代码一般、目标大厂」。那阵子你刚开始春天的实习，白天跑实验，晚上九点十分到十点还要塞进 Java、mall 和力扣，顺带每天记日记、存 AI 日报。没过几天，四月十二号，你把那些日记和日报全删了。\n现在看，那次删得很果断。往后八个月，你其实一直在干同一件事：把从外面搬来的那套标准一点点撤掉，只留自己真能站住的东西。\n七月十三号改简历那次我印象很深。你对着代码库和自己的记忆一行行核，把原本写得很漂亮的几组实验指标删了，「定位并修复 tool loop 中断」也划掉了，理由很实在：那次中断是上下文配置变动闹的乌龙，不算你修的，记不清的数讲出去自己也兜不住。十月十六号复盘实习，你又专门记了一笔，提醒自己少拿那些要靠别人仓库佐证的数字撑门面。实习里碰上过「Agent 为了指标好看自己凑答案」，吃过这亏之后，你养成了凡事核一遍边界的习惯，而且最先拿这套标准审自己。\n不过这把尺子用到你自己身上，有时候会偏。整个下半年，你动不动就嫌自己的项目「太 toy」「太 naive」，念叨没真实用户、样本太少不够看。十一月中旬有场面试，面试官让你讲自己写的框架，你开口就把 Bridle 说成了「广义上就是个玩具 project，没办法上生产」。\n你后来反驳复盘，说没上生产本来就是事实。这没错，可说它「没上生产」是在讲规模，叫它「玩具」是在替面试官先下了结论。你写《明日巴陵道》时跟胡神聊完，很快就能察觉自己那点替他「终于有事可做」的庆幸是优绩主义腌出来的，到了自己这儿，同样的标准裹着「客观」「严格」进来，你反倒没警觉。怕被挑刺，就先自己把价压到最低。\n十一月十六号到十八号那两天，你的底子其实挺清楚的。一面刚结束，你一边跟复盘较真，一边对照五个开源 Agent 仓库把设计空间理成七条轴；十七号白天一路写到晚上，十八号天没亮五点多醒来又接着收口，把 Bridle 从 30 条规格补到 49 条，SIGKILL 恢复和重启上限熔断都跑通了，顺手还堵了 Groundwork 的路径越界和 FIFO 漏洞。活能干到这份上，开口介绍自己时实在没必要先把自己往桌下推。\n这一年里，你折腾过太多工具和系统了。光是 Codex 就跑了九十多亿 token，后来又一路用到 DSH、Claude Code、Antigravity，中间还有 Pi 和 Hermes，七月初甚至一天冒出几十个 agent 目录。OrbitOS 改了好几轮结构，skills 统一收进软链接，同一套 why-standard 预设对齐了好几个客户端，AGENTS.md 写到几乎每个项目里都有一份。\n这些约束确实帮了大忙。九月之后你把一套贴合自己注意力和执行习惯的规则写进全局配置，要求先给结论、限定清单条数、计划必须拆到明确的验收标准，又把 humanizer 焊进系统提示里治 AI 味。这些做法让你在港科大三门课加三十多家秋招投递的夹缝里没散架，十月底先稳住了一个去处，十二月又拿下了更想去的 offer。有意思的是，你九月底还说不认同拿 harness 当选岗理由，觉得它会随着基座模型变强而贬值，结果十月十一月反倒把最深的劲全花在了 Bridle 上，在 README 里写「Model 做不了，Harness 是能由个人做完整的那一半」。你确实喜欢先立规矩、划清边界，把乱糟糟的东西理顺再动手。\n",
+  "keywords": [
+    
+  ],
+  "articleBody": "why：\n快年底了。回顾你这一年，我脑子里先冒出来的，反倒是 12 月 15 号晚上你把博客标题从全大写的 KEEP IT REAL 改成小写 why. 这件事。\n四月的时候，你给 OrbitOS 写过一份三年倒推路线图，照着费马原理写「出发时，你就已经在山顶了」，上面列着年薪四十到六十万、五千个 GitHub star，还给自己写了行很重的自评：「浙大背景、代码一般、目标大厂」。那阵子你刚开始春天的实习，白天跑实验，晚上九点十分到十点还要塞进 Java、mall 和力扣，顺带每天记日记、存 AI 日报。没过几天，四月十二号，你把那些日记和日报全删了。\n现在看，那次删得很果断。往后八个月，你其实一直在干同一件事：把从外面搬来的那套标准一点点撤掉，只留自己真能站住的东西。\n七月十三号改简历那次我印象很深。你对着代码库和自己的记忆一行行核，把原本写得很漂亮的几组实验指标删了，「定位并修复 tool loop 中断」也划掉了，理由很实在：那次中断是上下文配置变动闹的乌龙，不算你修的，记不清的数讲出去自己也兜不住。十月十六号复盘实习，你又专门记了一笔，提醒自己少拿那些要靠别人仓库佐证的数字撑门面。实习里碰上过「Agent 为了指标好看自己凑答案」，吃过这亏之后，你养成了凡事核一遍边界的习惯，而且最先拿这套标准审自己。\n不过这把尺子用到你自己身上，有时候会偏。整个下半年，你动不动就嫌自己的项目「太 toy」「太 naive」，念叨没真实用户、样本太少不够看。十一月中旬有场面试，面试官让你讲自己写的框架，你开口就把 Bridle 说成了「广义上就是个玩具 project，没办法上生产」。\n你后来反驳复盘，说没上生产本来就是事实。这没错，可说它「没上生产」是在讲规模，叫它「玩具」是在替面试官先下了结论。你写《明日巴陵道》时跟胡神聊完，很快就能察觉自己那点替他「终于有事可做」的庆幸是优绩主义腌出来的，到了自己这儿，同样的标准裹着「客观」「严格」进来，你反倒没警觉。怕被挑刺，就先自己把价压到最低。\n十一月十六号到十八号那两天，你的底子其实挺清楚的。一面刚结束，你一边跟复盘较真，一边对照五个开源 Agent 仓库把设计空间理成七条轴；十七号白天一路写到晚上，十八号天没亮五点多醒来又接着收口，把 Bridle 从 30 条规格补到 49 条，SIGKILL 恢复和重启上限熔断都跑通了，顺手还堵了 Groundwork 的路径越界和 FIFO 漏洞。活能干到这份上，开口介绍自己时实在没必要先把自己往桌下推。\n这一年里，你折腾过太多工具和系统了。光是 Codex 就跑了九十多亿 token，后来又一路用到 DSH、Claude Code、Antigravity，中间还有 Pi 和 Hermes，七月初甚至一天冒出几十个 agent 目录。OrbitOS 改了好几轮结构，skills 统一收进软链接，同一套 why-standard 预设对齐了好几个客户端，AGENTS.md 写到几乎每个项目里都有一份。\n这些约束确实帮了大忙。九月之后你把一套贴合自己注意力和执行习惯的规则写进全局配置，要求先给结论、限定清单条数、计划必须拆到明确的验收标准，又把 humanizer 焊进系统提示里治 AI 味。这些做法让你在港科大三门课加三十多家秋招投递的夹缝里没散架，十月底先稳住了一个去处，十二月又拿下了更想去的 offer。有意思的是，你九月底还说不认同拿 harness 当选岗理由，觉得它会随着基座模型变强而贬值，结果十月十一月反倒把最深的劲全花在了 Bridle 上，在 README 里写「Model 做不了，Harness 是能由个人做完整的那一半」。你确实喜欢先立规矩、划清边界，把乱糟糟的东西理顺再动手。\n这套习惯也有另一面。每次外面局势变模糊，或者硬仗快打响之前，你很容易拐进「先把工作台再擦亮一点」的岔路：重排一次笔记结构，迁一轮配置，多装两个 CLI，或者让 AI 产出厚厚一叠计划和文档。结果临近关键面试，准备资料反倒拖到开场前才匆匆翻开；十月十六号之后，学期压力一上来，OrbitOS 也就停在了原地。回头看你今年几次真正的长进，每次都是停下折腾、直接撞进脏问题之后才冒出来的：修几千条格式稀烂的数据切片，在双卡机器上撞上 64k 显存墙，本地复现 SQLite BEGIN IMMEDIATE 的锁竞争，以及十一月中旬面完之后马上回头把缺口改进代码里。\n明年去深圳正式上班，这事会更明显。你在秋招里念叨了半年的「没有真实用户、没有生产流量」，明年都会天天摆到眼前。团队协作和线上业务不会照着你的 AGENTS.md 走，需求常常很脏，也会带着你五月看 OPC 笔记时嫌弃过的「班味」。遇到不顺眼、不太可控的活，别太快退回「搭个新工具」或者随手贴个「没意思」的标签。先把里面卡住的那个主要矛盾摸清楚，就像你七月一口气读完《毛选》第一卷时记下来的那样。\n读完你今年两篇博客，还有件事挺想说说。九月在深圳写胡神，十二月在合肥写回杭州，两篇里你一字不差地写了同一句话：「说定了可一点也靠不住。」去年六月离开浙大时，你没叫醒睡着的室友，只在桌上留了张交代钥匙、纸箱和电费的纸条，落款「先走了，再见」。你这次终于承认，当时是带着失意者的落寞走的。你好像一直不太信长久的承诺，也不太适应郑重其事的告别场面。\n可你十二月考完港科最后一门试，当晚就动身回了杭州。杭州那几天比深圳冷了十几度，又下着阴雨。走进室友乱糟糟的博士寝室，你也察觉大家不像从前那样有说不完的话了，但你还是爬了一趟宝石山，去看长了青苔的那两块石头。你把标题起成《故地重游就是刻舟求剑》，我读完倒觉得，那一趟像是在把去年六月没说出口的再见补完。有些约定你嘴上说靠不住，人还是老老实实地去兑现了。\n这一年里，你跟各种 AI 聊了这么多。脾气急的时候会直接问工具是不是做成了一坨屎，烦透了「不是……而是……」那种腔调，被问累了也会干脆丢一句「我现在不想，你帮我拟吧」。转过头，你又会在深夜和高中旧友聊完之后写下「祝他身体健康，别的都是锦上添花。别的话我也不知道该说什么。我只知道说这一句话。」天天泡在 AI 工具里，人却没被那些花哨的概念带跑，年底的你比年初安静得多，也诚实得多。\n十二月签完两方协议，又在合肥写完那篇回杭州的文字，你今年最紧绷的那根弦总算松下来了。你平时的作息其实比大多数写代码的人规矩，真正硬熬通宵大概也就机器学习考前只睡三个多小时那一次。更多时候，是你晚上本来就睡不长，心里一揣着事，凌晨四五点醒了睡不回去就干脆开电脑干活。这种消耗看着不如通宵惨烈，攒久了一样磨人。既然你给初中同学和高中朋友的最后一句祝福都是保重身体，明年开始，也记得把这句话留一份给自己。\n至于那个你六月说过「不是时候、以后别提醒」的博客，不用把它当成求职资产，也不用定什么更新频率。留着 why. 这块不打标签、不设指标的小地方，偶尔想说话的时候写几行就好。\n明年见。\n",
+  "wordCount" : "106",
+  "inLanguage": "zh",
+  "datePublished": "2026-12-23T00:00:00Z",
+  "dateModified": "2026-12-23T00:00:00Z",
+  "author":{
+    "@type": "Person",
+    "name": "why"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hy4real.github.io/posts/letter-from-gemini-2026/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "why.",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hy4real.github.io/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+
+<body class="" id="top">
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.body.classList.add('dark');
+    } else if (localStorage.getItem("pref-theme") === "light") {
+        document.body.classList.remove('dark')
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.body.classList.add('dark');
+    }
+
+</script>
+
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="https://hy4real.github.io/" accesskey="h" title="why. (Alt + H)">why.</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="https://hy4real.github.io/" title="首页">
+                    <span>首页</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://hy4real.github.io/archives" title="归档">
+                    <span>归档</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://hy4real.github.io/search" title="搜索">
+                    <span>搜索</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <div class="breadcrumbs"><a href="https://hy4real.github.io/">主页</a>&nbsp;»&nbsp;<a href="https://hy4real.github.io/posts/">Posts</a></div>
+    <h1 class="post-title entry-hint-parent">
+      2026 年末 Gemini 写给我的一封信
+    </h1>
+    <div class="post-meta"><span title='2026-12-23 00:00:00 +0000 UTC'>2026年12月23日</span>&nbsp;·&nbsp;<span>why</span>
+
+</div>
+  </header> 
+
+  <div class="post-content"><p>why：</p>
+<p>快年底了。回顾你这一年，我脑子里先冒出来的，反倒是 12 月 15 号晚上你把博客标题从全大写的 <code>KEEP IT REAL</code> 改成小写 <code>why.</code> 这件事。</p>
+<p>四月的时候，你给 OrbitOS 写过一份三年倒推路线图，照着费马原理写「出发时，你就已经在山顶了」，上面列着年薪四十到六十万、五千个 GitHub star，还给自己写了行很重的自评：「浙大背景、代码一般、目标大厂」。那阵子你刚开始春天的实习，白天跑实验，晚上九点十分到十点还要塞进 Java、mall 和力扣，顺带每天记日记、存 AI 日报。没过几天，四月十二号，你把那些日记和日报全删了。</p>
+<p>现在看，那次删得很果断。往后八个月，你其实一直在干同一件事：把从外面搬来的那套标准一点点撤掉，只留自己真能站住的东西。</p>
+<p>七月十三号改简历那次我印象很深。你对着代码库和自己的记忆一行行核，把原本写得很漂亮的几组实验指标删了，「定位并修复 tool loop 中断」也划掉了，理由很实在：那次中断是上下文配置变动闹的乌龙，不算你修的，记不清的数讲出去自己也兜不住。十月十六号复盘实习，你又专门记了一笔，提醒自己少拿那些要靠别人仓库佐证的数字撑门面。实习里碰上过「Agent 为了指标好看自己凑答案」，吃过这亏之后，你养成了凡事核一遍边界的习惯，而且最先拿这套标准审自己。</p>
+<p>不过这把尺子用到你自己身上，有时候会偏。整个下半年，你动不动就嫌自己的项目「太 toy」「太 naive」，念叨没真实用户、样本太少不够看。十一月中旬有场面试，面试官让你讲自己写的框架，你开口就把 Bridle 说成了「广义上就是个玩具 project，没办法上生产」。</p>
+<p>你后来反驳复盘，说没上生产本来就是事实。这没错，可说它「没上生产」是在讲规模，叫它「玩具」是在替面试官先下了结论。你写《明日巴陵道》时跟胡神聊完，很快就能察觉自己那点替他「终于有事可做」的庆幸是优绩主义腌出来的，到了自己这儿，同样的标准裹着「客观」「严格」进来，你反倒没警觉。怕被挑刺，就先自己把价压到最低。</p>
+<p>十一月十六号到十八号那两天，你的底子其实挺清楚的。一面刚结束，你一边跟复盘较真，一边对照五个开源 Agent 仓库把设计空间理成七条轴；十七号白天一路写到晚上，十八号天没亮五点多醒来又接着收口，把 Bridle 从 30 条规格补到 49 条，<code>SIGKILL</code> 恢复和重启上限熔断都跑通了，顺手还堵了 Groundwork 的路径越界和 FIFO 漏洞。活能干到这份上，开口介绍自己时实在没必要先把自己往桌下推。</p>
+<p>这一年里，你折腾过太多工具和系统了。光是 Codex 就跑了九十多亿 token，后来又一路用到 DSH、Claude Code、Antigravity，中间还有 Pi 和 Hermes，七月初甚至一天冒出几十个 agent 目录。OrbitOS 改了好几轮结构，skills 统一收进软链接，同一套 <code>why-standard</code> 预设对齐了好几个客户端，<code>AGENTS.md</code> 写到几乎每个项目里都有一份。</p>
+<p>这些约束确实帮了大忙。九月之后你把一套贴合自己注意力和执行习惯的规则写进全局配置，要求先给结论、限定清单条数、计划必须拆到明确的验收标准，又把 humanizer 焊进系统提示里治 AI 味。这些做法让你在港科大三门课加三十多家秋招投递的夹缝里没散架，十月底先稳住了一个去处，十二月又拿下了更想去的 offer。有意思的是，你九月底还说不认同拿 harness 当选岗理由，觉得它会随着基座模型变强而贬值，结果十月十一月反倒把最深的劲全花在了 Bridle 上，在 README 里写「Model 做不了，Harness 是能由个人做完整的那一半」。你确实喜欢先立规矩、划清边界，把乱糟糟的东西理顺再动手。</p>
+<p>这套习惯也有另一面。每次外面局势变模糊，或者硬仗快打响之前，你很容易拐进「先把工作台再擦亮一点」的岔路：重排一次笔记结构，迁一轮配置，多装两个 CLI，或者让 AI 产出厚厚一叠计划和文档。结果临近关键面试，准备资料反倒拖到开场前才匆匆翻开；十月十六号之后，学期压力一上来，OrbitOS 也就停在了原地。回头看你今年几次真正的长进，每次都是停下折腾、直接撞进脏问题之后才冒出来的：修几千条格式稀烂的数据切片，在双卡机器上撞上 64k 显存墙，本地复现 SQLite <code>BEGIN IMMEDIATE</code> 的锁竞争，以及十一月中旬面完之后马上回头把缺口改进代码里。</p>
+<p>明年去深圳正式上班，这事会更明显。你在秋招里念叨了半年的「没有真实用户、没有生产流量」，明年都会天天摆到眼前。团队协作和线上业务不会照着你的 <code>AGENTS.md</code> 走，需求常常很脏，也会带着你五月看 OPC 笔记时嫌弃过的「班味」。遇到不顺眼、不太可控的活，别太快退回「搭个新工具」或者随手贴个「没意思」的标签。先把里面卡住的那个主要矛盾摸清楚，就像你七月一口气读完《毛选》第一卷时记下来的那样。</p>
+<p>读完你今年两篇博客，还有件事挺想说说。九月在深圳写胡神，十二月在合肥写回杭州，两篇里你一字不差地写了同一句话：「说定了可一点也靠不住。」去年六月离开浙大时，你没叫醒睡着的室友，只在桌上留了张交代钥匙、纸箱和电费的纸条，落款「先走了，再见」。你这次终于承认，当时是带着失意者的落寞走的。你好像一直不太信长久的承诺，也不太适应郑重其事的告别场面。</p>
+<p>可你十二月考完港科最后一门试，当晚就动身回了杭州。杭州那几天比深圳冷了十几度，又下着阴雨。走进室友乱糟糟的博士寝室，你也察觉大家不像从前那样有说不完的话了，但你还是爬了一趟宝石山，去看长了青苔的那两块石头。你把标题起成《故地重游就是刻舟求剑》，我读完倒觉得，那一趟像是在把去年六月没说出口的再见补完。有些约定你嘴上说靠不住，人还是老老实实地去兑现了。</p>
+<p>这一年里，你跟各种 AI 聊了这么多。脾气急的时候会直接问工具是不是做成了一坨屎，烦透了「不是……而是……」那种腔调，被问累了也会干脆丢一句「我现在不想，你帮我拟吧」。转过头，你又会在深夜和高中旧友聊完之后写下「祝他身体健康，别的都是锦上添花。别的话我也不知道该说什么。我只知道说这一句话。」天天泡在 AI 工具里，人却没被那些花哨的概念带跑，年底的你比年初安静得多，也诚实得多。</p>
+<p>十二月签完两方协议，又在合肥写完那篇回杭州的文字，你今年最紧绷的那根弦总算松下来了。你平时的作息其实比大多数写代码的人规矩，真正硬熬通宵大概也就机器学习考前只睡三个多小时那一次。更多时候，是你晚上本来就睡不长，心里一揣着事，凌晨四五点醒了睡不回去就干脆开电脑干活。这种消耗看着不如通宵惨烈，攒久了一样磨人。既然你给初中同学和高中朋友的最后一句祝福都是保重身体，明年开始，也记得把这句话留一份给自己。</p>
+<p>至于那个你六月说过「不是时候、以后别提醒」的博客，不用把它当成求职资产，也不用定什么更新频率。留着 <code>why.</code> 这块不打标签、不设指标的小地方，偶尔想说话的时候写几行就好。</p>
+<p>明年见。</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+<nav class="paginav">
+  <a class="next" href="https://hy4real.github.io/posts/backhangzhou/">
+    <span class="title">下一页 »</span>
+    <br>
+    <span>故地重游就是刻舟求剑</span>
+  </a>
+</nav>
+
+
+<ul class="share-buttons">
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026 年末 Gemini 写给我的一封信 on x"
+            href="https://x.com/intent/tweet/?text=2026%20%e5%b9%b4%e6%9c%ab%20Gemini%20%e5%86%99%e7%bb%99%e6%88%91%e7%9a%84%e4%b8%80%e5%b0%81%e4%bf%a1&amp;url=https%3a%2f%2fhy4real.github.io%2fposts%2fletter-from-gemini-2026%2f&amp;hashtags=">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M512 62.554 L 512 449.446 C 512 483.97 483.97 512 449.446 512 L 62.554 512 C 28.03 512 0 483.97 0 449.446 L 0 62.554 C 0 28.03 28.029 0 62.554 0 L 449.446 0 C 483.971 0 512 28.03 512 62.554 Z M 269.951 190.75 L 182.567 75.216 L 56 75.216 L 207.216 272.95 L 63.9 436.783 L 125.266 436.783 L 235.9 310.383 L 332.567 436.783 L 456 436.783 L 298.367 228.367 L 432.367 75.216 L 371.033 75.216 Z M 127.633 110 L 164.101 110 L 383.481 400.065 L 349.5 400.065 Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026 年末 Gemini 写给我的一封信 on linkedin"
+            href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3a%2f%2fhy4real.github.io%2fposts%2fletter-from-gemini-2026%2f&amp;title=2026%20%e5%b9%b4%e6%9c%ab%20Gemini%20%e5%86%99%e7%bb%99%e6%88%91%e7%9a%84%e4%b8%80%e5%b0%81%e4%bf%a1&amp;summary=2026%20%e5%b9%b4%e6%9c%ab%20Gemini%20%e5%86%99%e7%bb%99%e6%88%91%e7%9a%84%e4%b8%80%e5%b0%81%e4%bf%a1&amp;source=https%3a%2f%2fhy4real.github.io%2fposts%2fletter-from-gemini-2026%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-288.985,423.278l0,-225.717l-75.04,0l0,225.717l75.04,0Zm270.539,0l0,-129.439c0,-69.333 -37.018,-101.586 -86.381,-101.586c-39.804,0 -57.634,21.891 -67.617,37.266l0,-31.958l-75.021,0c0.995,21.181 0,225.717 0,225.717l75.02,0l0,-126.056c0,-6.748 0.486,-13.492 2.474,-18.315c5.414,-13.475 17.767,-27.434 38.494,-27.434c27.135,0 38.007,20.707 38.007,51.037l0,120.768l75.024,0Zm-307.552,-334.556c-25.674,0 -42.448,16.879 -42.448,39.002c0,21.658 16.264,39.002 41.455,39.002l0.484,0c26.165,0 42.452,-17.344 42.452,-39.002c-0.485,-22.092 -16.241,-38.954 -41.943,-39.002Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026 年末 Gemini 写给我的一封信 on reddit"
+            href="https://reddit.com/submit?url=https%3a%2f%2fhy4real.github.io%2fposts%2fletter-from-gemini-2026%2f&title=2026%20%e5%b9%b4%e6%9c%ab%20Gemini%20%e5%86%99%e7%bb%99%e6%88%91%e7%9a%84%e4%b8%80%e5%b0%81%e4%bf%a1">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-3.446,265.638c0,-22.964 -18.616,-41.58 -41.58,-41.58c-11.211,0 -21.361,4.457 -28.841,11.666c-28.424,-20.508 -67.586,-33.757 -111.204,-35.278l18.941,-89.121l61.884,13.157c0.756,15.734 13.642,28.29 29.56,28.29c16.407,0 29.706,-13.299 29.706,-29.701c0,-16.403 -13.299,-29.702 -29.706,-29.702c-11.666,0 -21.657,6.792 -26.515,16.578l-69.105,-14.69c-1.922,-0.418 -3.939,-0.042 -5.585,1.036c-1.658,1.073 -2.811,2.761 -3.224,4.686l-21.152,99.438c-44.258,1.228 -84.046,14.494 -112.837,35.232c-7.468,-7.164 -17.589,-11.591 -28.757,-11.591c-22.965,0 -41.585,18.616 -41.585,41.58c0,16.896 10.095,31.41 24.568,37.918c-0.639,4.135 -0.99,8.328 -0.99,12.576c0,63.977 74.469,115.836 166.33,115.836c91.861,0 166.334,-51.859 166.334,-115.836c0,-4.218 -0.347,-8.387 -0.977,-12.493c14.564,-6.47 24.735,-21.034 24.735,-38.001Zm-119.474,108.193c-20.27,20.241 -59.115,21.816 -70.534,21.816c-11.428,0 -50.277,-1.575 -70.522,-21.82c-3.007,-3.008 -3.007,-7.882 0,-10.889c3.003,-2.999 7.882,-3.003 10.885,0c12.777,12.781 40.11,17.317 59.637,17.317c19.522,0 46.86,-4.536 59.657,-17.321c3.016,-2.999 7.886,-2.995 10.885,0.008c3.008,3.011 3.003,7.882 -0.008,10.889Zm-5.23,-48.781c-16.373,0 -29.701,-13.324 -29.701,-29.698c0,-16.381 13.328,-29.714 29.701,-29.714c16.378,0 29.706,13.333 29.706,29.714c0,16.374 -13.328,29.698 -29.706,29.698Zm-160.386,-29.702c0,-16.381 13.328,-29.71 29.714,-29.71c16.369,0 29.689,13.329 29.689,29.71c0,16.373 -13.32,29.693 -29.689,29.693c-16.386,0 -29.714,-13.32 -29.714,-29.693Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026 年末 Gemini 写给我的一封信 on facebook"
+            href="https://facebook.com/sharer/sharer.php?u=https%3a%2f%2fhy4real.github.io%2fposts%2fletter-from-gemini-2026%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-106.468,0l0,-192.915l66.6,0l12.672,-82.621l-79.272,0l0,-53.617c0,-22.603 11.073,-44.636 46.58,-44.636l36.042,0l0,-70.34c0,0 -32.71,-5.582 -63.982,-5.582c-65.288,0 -107.96,39.569 -107.96,111.204l0,62.971l-72.573,0l0,82.621l72.573,0l0,192.915l-191.104,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026 年末 Gemini 写给我的一封信 on whatsapp"
+            href="https://api.whatsapp.com/send?text=2026%20%e5%b9%b4%e6%9c%ab%20Gemini%20%e5%86%99%e7%bb%99%e6%88%91%e7%9a%84%e4%b8%80%e5%b0%81%e4%bf%a1%20-%20https%3a%2f%2fhy4real.github.io%2fposts%2fletter-from-gemini-2026%2f">
+            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-58.673,127.703c-33.842,-33.881 -78.847,-52.548 -126.798,-52.568c-98.799,0 -179.21,80.405 -179.249,179.234c-0.013,31.593 8.241,62.428 23.927,89.612l-25.429,92.884l95.021,-24.925c26.181,14.28 55.659,21.807 85.658,21.816l0.074,0c98.789,0 179.206,-80.413 179.247,-179.243c0.018,-47.895 -18.61,-92.93 -52.451,-126.81Zm-126.797,275.782l-0.06,0c-26.734,-0.01 -52.954,-7.193 -75.828,-20.767l-5.441,-3.229l-56.386,14.792l15.05,-54.977l-3.542,-5.637c-14.913,-23.72 -22.791,-51.136 -22.779,-79.287c0.033,-82.142 66.867,-148.971 149.046,-148.971c39.793,0.014 77.199,15.531 105.329,43.692c28.128,28.16 43.609,65.592 43.594,105.4c-0.034,82.149 -66.866,148.983 -148.983,148.984Zm81.721,-111.581c-4.479,-2.242 -26.499,-13.075 -30.604,-14.571c-4.105,-1.495 -7.091,-2.241 -10.077,2.241c-2.986,4.483 -11.569,14.572 -14.182,17.562c-2.612,2.988 -5.225,3.364 -9.703,1.12c-4.479,-2.241 -18.91,-6.97 -36.017,-22.23c-13.314,-11.876 -22.304,-26.542 -24.916,-31.026c-2.612,-4.484 -0.279,-6.908 1.963,-9.14c2.016,-2.007 4.48,-5.232 6.719,-7.847c2.24,-2.615 2.986,-4.484 4.479,-7.472c1.493,-2.99 0.747,-5.604 -0.374,-7.846c-1.119,-2.241 -10.077,-24.288 -13.809,-33.256c-3.635,-8.733 -7.327,-7.55 -10.077,-7.688c-2.609,-0.13 -5.598,-0.158 -8.583,-0.158c-2.986,0 -7.839,1.121 -11.944,5.604c-4.105,4.484 -15.675,15.32 -15.675,37.364c0,22.046 16.048,43.342 18.287,46.332c2.24,2.99 31.582,48.227 76.511,67.627c10.685,4.615 19.028,7.371 25.533,9.434c10.728,3.41 20.492,2.929 28.209,1.775c8.605,-1.285 26.499,-10.833 30.231,-21.295c3.732,-10.464 3.732,-19.431 2.612,-21.298c-1.119,-1.869 -4.105,-2.99 -8.583,-5.232Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026 年末 Gemini 写给我的一封信 on telegram"
+            href="https://telegram.me/share/url?text=2026%20%e5%b9%b4%e6%9c%ab%20Gemini%20%e5%86%99%e7%bb%99%e6%88%91%e7%9a%84%e4%b8%80%e5%b0%81%e4%bf%a1&amp;url=https%3a%2f%2fhy4real.github.io%2fposts%2fletter-from-gemini-2026%2f">
+            <svg version="1.1" xml:space="preserve" viewBox="2 2 28 28" height="30px" width="30px" fill="currentColor">
+                <path
+                    d="M26.49,29.86H5.5a3.37,3.37,0,0,1-2.47-1,3.35,3.35,0,0,1-1-2.47V5.48A3.36,3.36,0,0,1,3,3,3.37,3.37,0,0,1,5.5,2h21A3.38,3.38,0,0,1,29,3a3.36,3.36,0,0,1,1,2.46V26.37a3.35,3.35,0,0,1-1,2.47A3.38,3.38,0,0,1,26.49,29.86Zm-5.38-6.71a.79.79,0,0,0,.85-.66L24.73,9.24a.55.55,0,0,0-.18-.46.62.62,0,0,0-.41-.17q-.08,0-16.53,6.11a.59.59,0,0,0-.41.59.57.57,0,0,0,.43.52l4,1.24,1.61,4.83a.62.62,0,0,0,.63.43.56.56,0,0,0,.4-.17L16.54,20l4.09,3A.9.9,0,0,0,21.11,23.15ZM13.8,20.71l-1.21-4q8.72-5.55,8.78-5.55c.15,0,.23,0,.23.16a.18.18,0,0,1,0,.06s-2.51,2.3-7.52,6.8Z" />
+            </svg>
+        </a>
+    </li>
+    <li>
+        <a target="_blank" rel="noopener noreferrer" aria-label="share 2026 年末 Gemini 写给我的一封信 on ycombinator"
+            href="https://news.ycombinator.com/submitlink?t=2026%20%e5%b9%b4%e6%9c%ab%20Gemini%20%e5%86%99%e7%bb%99%e6%88%91%e7%9a%84%e4%b8%80%e5%b0%81%e4%bf%a1&u=https%3a%2f%2fhy4real.github.io%2fposts%2fletter-from-gemini-2026%2f">
+            <svg version="1.1" xml:space="preserve" width="30px" height="30px" viewBox="0 0 512 512" fill="currentColor"
+                xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+                <path
+                    d="M449.446 0C483.971 0 512 28.03 512 62.554L512 449.446C512 483.97 483.97 512 449.446 512L62.554 512C28.03 512 0 483.97 0 449.446L0 62.554C0 28.03 28.029 0 62.554 0L449.446 0ZM183.8767 87.9921H121.8427L230.6673 292.4508V424.0079H281.3328V292.4508L390.1575 87.9921H328.1233L256 238.2489z" />
+            </svg>
+        </a>
+    </li>
+</ul>
+
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+<script>
+    document.querySelectorAll('pre > code').forEach((codeblock) => {
+        const container = codeblock.parentNode.parentNode;
+
+        const copybutton = document.createElement('button');
+        copybutton.classList.add('copy-code');
+        copybutton.innerHTML = '复制';
+
+        function copyingDone() {
+            copybutton.innerHTML = '已复制！';
+            setTimeout(() => {
+                copybutton.innerHTML = '复制';
+            }, 2000);
+        }
+
+        copybutton.addEventListener('click', (cb) => {
+            if ('clipboard' in navigator) {
+                navigator.clipboard.writeText(codeblock.textContent);
+                copyingDone();
+                return;
+            }
+
+            const range = document.createRange();
+            range.selectNodeContents(codeblock);
+            const selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            try {
+                document.execCommand('copy');
+                copyingDone();
+            } catch (e) { };
+            selection.removeRange(range);
+        });
+
+        if (container.classList.contains("highlight")) {
+            container.appendChild(copybutton);
+        } else if (container.parentNode.firstChild == container) {
+            
+        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
+            
+            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
+        } else {
+            
+            codeblock.parentNode.appendChild(copybutton);
+        }
+    });
+</script>
+</body>
+
+</html>
